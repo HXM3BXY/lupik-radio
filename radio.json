@@ -1,0 +1,187 @@
+{
+ "v": 1,
+ "tracks": [
+  {
+   "f": "magic/01.m4a",
+   "t": "Cardi B — Don't Chart",
+   "st": "magic",
+   "d": 164.3,
+   "b": 2234600
+  },
+  {
+   "f": "magic/02.m4a",
+   "t": "Fergie — London Bridge",
+   "st": "magic",
+   "d": 241.4,
+   "b": 3099340
+  },
+  {
+   "f": "toxic/01.m4a",
+   "t": "AMBAM — Say10",
+   "st": "toxic",
+   "d": 315.0,
+   "b": 4148768
+  },
+  {
+   "f": "toxic/02.m4a",
+   "t": "Basstrologe — Somebody To Love",
+   "st": "toxic",
+   "d": 136.2,
+   "b": 1740218
+  },
+  {
+   "f": "toxic/03.m4a",
+   "t": "Dr.Sheppat — Ohne Zusätze",
+   "st": "toxic",
+   "d": 93.3,
+   "b": 1234560
+  },
+  {
+   "f": "toxic/04.m4a",
+   "t": "FEEZZ, HardBack — Kuliki",
+   "st": "toxic",
+   "d": 154.3,
+   "b": 1983524
+  },
+  {
+   "f": "toxic/05.m4a",
+   "t": "ILYAA — Bla Bla Bla",
+   "st": "toxic",
+   "d": 118.4,
+   "b": 1539388
+  },
+  {
+   "f": "toxic/06.m4a",
+   "t": "MCR-T, Miss Bashful — Slut Commandments",
+   "st": "toxic",
+   "d": 173.6,
+   "b": 2310496
+  },
+  {
+   "f": "toxic/07.m4a",
+   "t": "Memento Mori — Throw It Back",
+   "st": "toxic",
+   "d": 124.5,
+   "b": 1617070
+  },
+  {
+   "f": "toxic/08.m4a",
+   "t": "NOSHPA — Ессентуки",
+   "st": "toxic",
+   "d": 125.1,
+   "b": 1605384
+  },
+  {
+   "f": "toxic/09.m4a",
+   "t": "Pupa Nas T, FOVOS, Denise Belfon — Work",
+   "st": "toxic",
+   "d": 178.5,
+   "b": 2358219
+  },
+  {
+   "f": "toxic/10.m4a",
+   "t": "Russian Village Boys, Cosmo & Skoro — Cyka",
+   "st": "toxic",
+   "d": 203.9,
+   "b": 2692553
+  },
+  {
+   "f": "toxic/11.m4a",
+   "t": "TotenKore, Corrat — Shake Junt",
+   "st": "toxic",
+   "d": 278.1,
+   "b": 3634170
+  },
+  {
+   "f": "toxic/12.m4a",
+   "t": "VIKO63 — Mucho Gusto",
+   "st": "toxic",
+   "d": 170.9,
+   "b": 2211068
+  },
+  {
+   "f": "toxic/13.m4a",
+   "t": "Девиантный диалект — Река",
+   "st": "toxic",
+   "d": 128.0,
+   "b": 1655537
+  },
+  {
+   "f": "karamel/01.m4a",
+   "t": "Daddy Yankee — Gasolina",
+   "st": "karamel",
+   "d": 290.7,
+   "b": 3707103
+  },
+  {
+   "f": "karamel/02.m4a",
+   "t": "Tame Impala — Dracula",
+   "st": "karamel",
+   "d": 205.4,
+   "b": 2641933
+  },
+  {
+   "f": "karamel/03.m4a",
+   "t": "Flo Rida, Ke$ha — Right Round",
+   "st": "karamel",
+   "d": 208.0,
+   "b": 2638023
+  },
+  {
+   "f": "karamel/04.m4a",
+   "t": "Gwen Stefani — Hollaback Girl",
+   "st": "karamel",
+   "d": 199.9,
+   "b": 2594255
+  },
+  {
+   "f": "karamel/05.m4a",
+   "t": "Cardi B, Bad Bunny, J Balvin — I Like It",
+   "st": "karamel",
+   "d": 253.5,
+   "b": 3288419
+  },
+  {
+   "f": "karamel/06.m4a",
+   "t": "Kylie Minogue — Can't Get You Out Of My Head",
+   "st": "karamel",
+   "d": 230.7,
+   "b": 2978559
+  },
+  {
+   "f": "karamel/07.m4a",
+   "t": "Maroon 5 — This Love",
+   "st": "karamel",
+   "d": 206.9,
+   "b": 2635060
+  },
+  {
+   "f": "karamel/08.m4a",
+   "t": "P!nk — Get the Party Started",
+   "st": "karamel",
+   "d": 191.7,
+   "b": 2501795
+  },
+  {
+   "f": "karamel/09.m4a",
+   "t": "Timbaland, Keri Hilson, D.O.E. — The Way I Are",
+   "st": "karamel",
+   "d": 179.3,
+   "b": 2321395
+  },
+  {
+   "f": "karamel/10.m4a",
+   "t": "Kesha — TiK ToK",
+   "st": "karamel",
+   "d": 199.7,
+   "b": 2606431
+  },
+  {
+   "f": "fresh/01.m4a",
+   "t": "Gunna — Count Up",
+   "st": "fresh",
+   "d": 181.5,
+   "b": 2439751
+  }
+ ]
+}
