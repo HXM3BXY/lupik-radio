@@ -16,6 +16,41 @@
    "b": 3099340
   },
   {
+   "f": "magic/03.m4a",
+   "t": "Cardi B — Bodak Yellow",
+   "st": "magic",
+   "d": 223.8,
+   "b": 2962985
+  },
+  {
+   "f": "magic/04.m4a",
+   "t": "Kris Kross — Jump",
+   "st": "magic",
+   "d": 197.6,
+   "b": 2521848
+  },
+  {
+   "f": "magic/05.m4a",
+   "t": "Nicki Minaj — Did It On'em",
+   "st": "magic",
+   "d": 212.4,
+   "b": 2777186
+  },
+  {
+   "f": "magic/06.m4a",
+   "t": "Nicki Minaj — Stupid Hoe",
+   "st": "magic",
+   "d": 209.8,
+   "b": 2619929
+  },
+  {
+   "f": "magic/07.m4a",
+   "t": "Salt-N-Pepa — Shoop",
+   "st": "magic",
+   "d": 248.8,
+   "b": 3223445
+  },
+  {
    "f": "toxic/01.m4a",
    "t": "AMBAM — Say10",
    "st": "toxic",
@@ -182,6 +217,209 @@
    "st": "fresh",
    "d": 181.5,
    "b": 2439751
+  },
+  {
+   "f": "down/01.m4a",
+   "t": "2Pac — California Love",
+   "st": "down",
+   "d": 348.1,
+   "b": 4541138
+  },
+  {
+   "f": "down/02.m4a",
+   "t": "50 Cent — In Da Club",
+   "st": "down",
+   "d": 193.5,
+   "b": 2567543
+  },
+  {
+   "f": "down/03.m4a",
+   "t": "A$AP Rocky — Fashion Killa",
+   "st": "down",
+   "d": 236.3,
+   "b": 3058748
+  },
+  {
+   "f": "down/04.m4a",
+   "t": "Blackstreet, Dr. Dre, Queen Pen — No Diggity",
+   "st": "down",
+   "d": 306.0,
+   "b": 4028869
+  },
+  {
+   "f": "down/05.m4a",
+   "t": "Chamillionaire — Ridin'",
+   "st": "down",
+   "d": 306.0,
+   "b": 3986441
+  },
+  {
+   "f": "down/06.m4a",
+   "t": "Chingy, Jermaine Dupri, Trina — Right Thurr",
+   "st": "down",
+   "d": 222.7,
+   "b": 2930724
+  },
+  {
+   "f": "down/07.m4a",
+   "t": "Coolio, LV — Gangsta's Paradise",
+   "st": "down",
+   "d": 241.0,
+   "b": 3090286
+  },
+  {
+   "f": "down/08.m4a",
+   "t": "Cypress Hill — Insane In The Brain",
+   "st": "down",
+   "d": 200.6,
+   "b": 2579370
+  },
+  {
+   "f": "down/09.m4a",
+   "t": "DMX — Party Up",
+   "st": "down",
+   "d": 273.0,
+   "b": 3518422
+  },
+  {
+   "f": "down/10.m4a",
+   "t": "Eminem — Lose Yourself",
+   "st": "down",
+   "d": 320.4,
+   "b": 4191327
+  },
+  {
+   "f": "down/11.m4a",
+   "t": "Fat Joe, Remy Ma, French Montana, Infrared — All The Way Up",
+   "st": "down",
+   "d": 192.0,
+   "b": 2509376
+  },
+  {
+   "f": "down/12.m4a",
+   "t": "Gang Starr — Full Clip",
+   "st": "down",
+   "d": 217.0,
+   "b": 2824864
+  },
+  {
+   "f": "down/13.m4a",
+   "t": "Grandmaster Flash — The Message",
+   "st": "down",
+   "d": 264.7,
+   "b": 3430874
+  },
+  {
+   "f": "down/14.m4a",
+   "t": "Kanye West, Big Sean, Pusha T, 2 Chainz — Mercy",
+   "st": "down",
+   "d": 329.4,
+   "b": 4330609
+  },
+  {
+   "f": "down/15.m4a",
+   "t": "Kendrick Lamar, MC Eiht — m.A.A.d city",
+   "st": "down",
+   "d": 350.2,
+   "b": 4577266
+  },
+  {
+   "f": "down/16.m4a",
+   "t": "N.W.A — Fuck Tha Police",
+   "st": "down",
+   "d": 345.8,
+   "b": 4586815
+  },
+  {
+   "f": "down/17.m4a",
+   "t": "Ol Dirty Bastard — Shimmy Shimmy Ya",
+   "st": "down",
+   "d": 159.3,
+   "b": 2044643
+  },
+  {
+   "f": "down/18.m4a",
+   "t": "Onyx — Slam",
+   "st": "down",
+   "d": 217.2,
+   "b": 2826305
+  },
+  {
+   "f": "down/19.m4a",
+   "t": "Pharoahe Monch — Simon Says",
+   "st": "down",
+   "d": 180.0,
+   "b": 2298610
+  },
+  {
+   "f": "down/20.m4a",
+   "t": "Run DMC — It's Tricky",
+   "st": "down",
+   "d": 184.4,
+   "b": 2434644
+  },
+  {
+   "f": "down/21.m4a",
+   "t": "Sir Mix-A-Lot — Baby Got Back",
+   "st": "down",
+   "d": 261.8,
+   "b": 3466554
+  },
+  {
+   "f": "down/22.m4a",
+   "t": "Snoop Dogg, Dr. Dre — Nuthin' but a 'G' Thang",
+   "st": "down",
+   "d": 235.3,
+   "b": 3010178
+  },
+  {
+   "f": "down/23.m4a",
+   "t": "Terror Squad, Remy, Fat Joe — Lean Back",
+   "st": "down",
+   "d": 247.4,
+   "b": 3216451
+  },
+  {
+   "f": "down/24.m4a",
+   "t": "The Notorious B.I.G. — Hypnotize",
+   "st": "down",
+   "d": 229.9,
+   "b": 3019641
+  },
+  {
+   "f": "down/25.m4a",
+   "t": "Travis Scott — The Plan",
+   "st": "down",
+   "d": 185.9,
+   "b": 2379268
+  },
+  {
+   "f": "down/26.m4a",
+   "t": "Travis Scott, Kendrick Lamar — Goosebumps",
+   "st": "down",
+   "d": 243.9,
+   "b": 3211789
+  },
+  {
+   "f": "down/27.m4a",
+   "t": "Travis Scott, Kid Cudi — The Scotts",
+   "st": "down",
+   "d": 166.0,
+   "b": 2198356
+  },
+  {
+   "f": "down/28.m4a",
+   "t": "Wu-Tang Clan — Protect Ya Neck",
+   "st": "down",
+   "d": 277.3,
+   "b": 3591692
+  },
+  {
+   "f": "down/29.m4a",
+   "t": "Ying Yang Twins, Lil Jon, The East Side Boyz — Get Low",
+   "st": "down",
+   "d": 334.1,
+   "b": 4378236
   }
  ]
 }
